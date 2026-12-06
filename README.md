@@ -12,7 +12,7 @@
 
 ### Sobre mim:
 <div align="justify">
-  <i><b>Olá</b> :wave:, sou o <b>Enei Pereira</b>, tenho 29 anos, sou do RJ e sou programador em constante aprendizado há 4 anos e alguns meses.</i>
+  <i><b>Olá</b> :wave:, sou o <b>Enei Pereira</b>, tenho 30 anos, sou do RJ e sou engenheiro de software.</i>
   <br/>
   <br/>
   <i>Formado em Desenvolvimento Web Fullstack na <a href="https://www.betrybe.com/" target="_blank">Trybe</a>. Possuo uma inclinação maior para a área de Backend.</i>
@@ -23,10 +23,10 @@
   <i>Tecnólogo em Banco de Dados pela <a href="https://portal.pucrs.br/">PUCRS</a></i>
   <br/>
   <br/>
-  <i>Possuo as certificações <b>AWS Cloud Practitioner</b>, <b>AWS Developer Associate</b>, <b>AZ-900</b>, <b>AI-900</b></i>
+  <i>Possuo as certificações <b>AWS Cloud Practitioner</b>, <b>AWS AI Practitioner</b>, <b>AWS Developer Associate</b>, <b>AZ-900</b>, <b>AI-900</b></i>
   <br/>
   <br/>
-  <i>Tenho interesse em aprender novas linguagens, como <b>C#</b>, <b>Go</b> e <b>Rust</b>.</i>
+  <i>Tenho interesse em aprender novas linguagens, como <b>C#</b> e <b>Rust</b>.</i>
 </div>
 
 -----
@@ -40,7 +40,8 @@
   <a href="https://www.typescriptlang.org/" target="_blank"><img align="center" height="40" width="40" title="TS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" /></a>
   <a href="https://www.java.com/pt-br/" target="_blank"><img align="center" height="40" width="40" title="Java" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/java/java-original.svg" /></a>
   <a href="https://spring.io/" target="_blank"><img align="center" height="40" width="40" title="Spring" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/spring/spring-original.svg" /></a>
-  <a href="https://aws.amazon.com/" target="_blank"><img align="center" height="40" width="40" title="AWS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" /></a>
+  <a href="https://www.java.com/pt-br/" target="_blank"><img align="center" height="40" width="40" title="Java" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/go/go-original-wordmark.svg" /></a>
+  <a href="https://aws.amazon.com/" target="_blank"><img align="center" height="40" width="40" title="AWS" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/amazonwebservices/amazonwebservices-original.svg" /></a>
   <a href="https://www.python.org/" target="_blank"><img align="center" height="40" width="40" title="Python" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" /></a>
   <a href="https://pt-br.reactjs.org/" target="_blank"><img align="center" height="40" width="40" title="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" /></a>
   <a href="https://nodejs.org/en/" target="_blank"><img align="center" height="40" width="40" title="Node" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" /></a>
