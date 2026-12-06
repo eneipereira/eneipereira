@@ -64,6 +64,6 @@
 -----
 
 <div>
-  <img width="410px" align="center" src="./profile/stats.svg" />
-  <img width="410px" height="165px" align="center" src="./profile/top-langs.svg" />
- </div>
+  <img width="410px" align="center" src="https://github-stats-extended.vercel.app/api?username=eneipereira&custom_title=My%20GitHub%20Stats&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github" />
+  <img width="410px" height="165px" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=eneipereira&layout=compact&langs_count=6&theme=dark_github" />
+</div>
